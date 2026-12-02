@@ -1,0 +1,14 @@
+# Installed by setup_wsl.sh. PyTorch (used only by the noise filter) comes from the
+# existing "seamless" environment.
+aiohttp>=3.9
+numpy
+silero-vad
+# 4.4.0 uses cuDNN 8, which the existing PyTorch install already provides.
+ctranslate2==4.4.0
+sentencepiece
+# the translator's tokenizer
+transformers==4.51.3
+huggingface-hub<1.0
+scipy
+# the voice (brings onnxruntime)
+supertonic==1.3.1

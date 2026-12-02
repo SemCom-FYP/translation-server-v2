@@ -1,0 +1,6 @@
+.venv/
+models/
+__pycache__/
+.torch-constraints.txt
+recordings/
+*.log
